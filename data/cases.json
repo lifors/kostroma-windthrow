@@ -1,0 +1,90 @@
+[
+  {
+    "id": "wt-624-1",
+    "name": "Ветровал 624 · восток области",
+    "windthrow_id": 624,
+    "storm_id": 456,
+    "polygon_rank": 1,
+    "point": [
+      125,
+      128
+    ],
+    "event_date": "15.08.2016",
+    "before": {
+      "date": "2016-08-07",
+      "asset": "ML-20160807",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/ML/S2A_MSIL1C_20160807T083012_N0204_R021_T38VML_20160807T083013.SAFE/GRANULE/L1C_T38VML_A005881_20160807T083013/IMG_DATA/T38VML_20160807T083012_TCI.jp2"
+    },
+    "after": {
+      "date": "2016-08-27",
+      "asset": "ML-20160827",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/ML/S2A_MSIL1C_20160827T083012_N0204_R021_T38VML_20160827T083010.SAFE/GRANULE/L1C_T38VML_A006167_20160827T083010/IMG_DATA/T38VML_20160827T083012_TCI.jp2"
+    }
+  },
+  {
+    "id": "wt-636-1",
+    "name": "Ветровал 636 · север области",
+    "windthrow_id": 636,
+    "storm_id": 433,
+    "polygon_rank": 1,
+    "point": [
+      133,
+      128
+    ],
+    "event_date": "27.07.2016 – 07.08.2016",
+    "before": {
+      "date": "2016-07-25",
+      "asset": "ML-20160725",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/ML/S2A_MSIL1C_20160725T082012_N0204_R121_T38VML_20160725T082012.SAFE/GRANULE/L1C_T38VML_A005695_20160725T082012/IMG_DATA/T38VML_20160725T082012_TCI.jp2"
+    },
+    "after": {
+      "date": "2016-08-07",
+      "asset": "ML-20160807",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/ML/S2A_MSIL1C_20160807T083012_N0204_R021_T38VML_20160807T083013.SAFE/GRANULE/L1C_T38VML_A005881_20160807T083013/IMG_DATA/T38VML_20160807T083012_TCI.jp2"
+    }
+  },
+  {
+    "id": "wt-625-1",
+    "name": "Ветровал 625 · север области",
+    "windthrow_id": 625,
+    "storm_id": 453,
+    "polygon_rank": 1,
+    "point": [
+      124,
+      131
+    ],
+    "event_date": "15.08.2016",
+    "before": {
+      "date": "2016-08-07",
+      "asset": "LL-20160807",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/LL/S2A_MSIL1C_20160807T083012_N0204_R021_T38VLL_20160807T083013.SAFE/GRANULE/L1C_T38VLL_A005881_20160807T083013/IMG_DATA/T38VLL_20160807T083012_TCI.jp2"
+    },
+    "after": {
+      "date": "2016-09-06",
+      "asset": "LL-20160906",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/LL/S2A_MSIL1C_20160906T082602_N0204_R021_T38VLL_20160906T083151.SAFE/GRANULE/L1C_T38VLL_A006310_20160906T083151/IMG_DATA/T38VLL_20160906T082602_TCI.jp2"
+    }
+  },
+  {
+    "id": "wt-655-2",
+    "name": "Ветровал 655 · юго-восток области",
+    "windthrow_id": 655,
+    "storm_id": 471,
+    "polygon_rank": 2,
+    "point": [
+      204,
+      177
+    ],
+    "event_date": "30.07.2017",
+    "before": {
+      "date": "2017-07-20",
+      "asset": "MK-20170720",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/MK/S2A_MSIL1C_20170720T081601_N0205_R121_T38VMK_20170720T082306.SAFE/GRANULE/L1C_T38VMK_A010843_20170720T082306/IMG_DATA/T38VMK_20170720T081601_TCI.jp2"
+    },
+    "after": {
+      "date": "2017-08-17",
+      "asset": "MK-20170817",
+      "url": "https://storage.googleapis.com/gcp-public-data-sentinel-2/tiles/38/V/MK/S2B_MSIL1C_20170817T082559_N0205_R021_T38VMK_20170817T082559.SAFE/GRANULE/L1C_T38VMK_A002335_20170817T082559/IMG_DATA/T38VMK_20170817T082559_TCI.jp2"
+    }
+  }
+]
